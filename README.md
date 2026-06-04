@@ -149,23 +149,6 @@ python scripts/run_eval.py --benchmark research_bench --num_questions 20 --confi
 - 再做相似度筛选
 - 最后仅对少量高相似、存在歧义的样本使用 LLM judge
 
-## 当前适合开源保留的内容
-
-已保留：
-
-- 核心代码
-- 配置文件
-- 评测实现
-- 官方 benchmark 桥接脚本
-
-已默认忽略：
-
-- 本地虚拟环境
-- 运行输出
-- 临时文件
-- 本地数据库
-- 官方 benchmark 运行产物
-
 ## License
 
 MIT
